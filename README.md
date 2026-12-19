@@ -1,13 +1,29 @@
-# Creators.app – PurpleMerit assignment
+# Creators.app — PurpleMerit assignment
 
-React + Vite frontend prototype based on the supplied login and booking reference PDFs. Includes simulated email/phone authentication, profile setup, website preview, booking requests, availability and pricing, and localStorage persistence. This is a frontend demo, not production authentication or payment processing. Some secondary Figma states and exact visual details are approximated; photo cropping, real OTP/email delivery and real calls are not implemented.
+Responsive React + Vite frontend for the supplied login and booking references. The implementation uses a deliberately simple light-purple layout with a focused authentication card and a clean creator dashboard. It includes booking request review, request confirmation states, availability editor, pricing rules, unavailable dates, responsive navigation, and localStorage persistence.
+
+This is a frontend-only demo: authentication, OTP delivery, payments, and video calls are simulated.
+
+## Structure
+
+```
+src/
+├── App.jsx                 # Screens, flows, and dashboard components
+├── data.js                 # Seed data and navigation configuration
+├── main.jsx                # Vite entry point
+├── components/Icon.jsx     # Reusable inline SVG icon set
+└── styles.css              # Responsive visual system
+```
 
 ## Run
+
+```bash
+npm.cmd install
+npm.cmd run dev
 ```
-npm install
-npm run dev
-```
-Open the local URL printed in the terminal. From the landing page, select Sign in / Sign up. For a new profile, select Sign up with email, enter an email, then a password of at least six characters. Alternatively use phone and any six-digit code. Login also opens the booking dashboard. Data is stored in the browser.
+
+From the landing page, select Sign in. Use any valid email and a password with at least six characters to open the dashboard. The sign-up path collects a profile, and the phone path accepts any valid number plus any six-digit code. Booking actions and availability edits are stored in the browser.
 
 ## Deploy on Vercel
-Push this folder to a GitHub repository, import the repository in Vercel, select Vite, build command `npm run build`, output directory `dist`, and deploy. Submit the repository and deployed URL in the employer's form.
+
+Push this folder to a GitHub repository, import the repository in Vercel, select Vite, build with `npm run build`, and use `dist` as the output directory.
